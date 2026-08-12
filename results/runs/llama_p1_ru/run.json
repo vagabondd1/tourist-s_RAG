@@ -1,0 +1,36 @@
+{
+  "tag": "llama_p1_ru",
+  "date": "2026-08-12",
+  "reader": "unsloth/llama-3-8b-Instruct-bnb-4bit",
+  "prompt": "prompts/reader_v1_ru.txt",
+  "prefill": "Отвечаю на русском языке.",
+  "testset": "results/contexts_50.csv",
+  "contexts_from": "results/contexts_50.csv",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 512
+  },
+  "judge": {
+    "model": "deepseek/deepseek-chat",
+    "max_tokens": 4096,
+    "temperature": 0.0
+  },
+  "metrics": {
+    "faithfulness": 0.6576,
+    "faithfulness_n": 50,
+    "context_recall": 0.9294,
+    "context_recall_n": 50,
+    "context_precision": 0.95,
+    "context_precision_n": 50
+  },
+  "checks": {
+    "russian": "50/50",
+    "doc_refs": 7,
+    "empty": 0,
+    "refusals_clean": 0,
+    "refusals_hedged": 17,
+    "words_median": 96
+  },
+  "notes": "перезамер после починки языка",
+  "data": "metrics.csv содержит вопрос, контексты, ответ, эталон и три метрики"
+}

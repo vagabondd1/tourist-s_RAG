@@ -29,6 +29,12 @@ env/
 file.csv
 faiss.bin
 testset_*.csv
+data_processed.csv
+answers_*.csv
+metrics_*.csv
+
+# Служебное, нужно только локально
+scripts/
 *.npy
 *.pkl
 *.bin

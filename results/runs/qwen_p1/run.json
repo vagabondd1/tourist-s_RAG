@@ -1,0 +1,36 @@
+{
+  "tag": "qwen_p1",
+  "date": "2026-08-11",
+  "reader": "unsloth/Qwen2.5-7B-Instruct-bnb-4bit",
+  "prompt": "prompts/reader_v1.txt",
+  "prefill": null,
+  "testset": "results/contexts_50.csv",
+  "contexts_from": "results/contexts_50.csv",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 512
+  },
+  "judge": {
+    "model": "deepseek/deepseek-chat",
+    "max_tokens": 4096,
+    "temperature": 0.0
+  },
+  "metrics": {
+    "faithfulness": 0.6844,
+    "faithfulness_n": 50,
+    "context_recall": 0.9461,
+    "context_recall_n": 50,
+    "context_precision": 0.9267,
+    "context_precision_n": 50
+  },
+  "checks": {
+    "russian": "50/50",
+    "doc_refs": 0,
+    "empty": 0,
+    "refusals_clean": 3,
+    "refusals_hedged": 1,
+    "words_median": 180
+  },
+  "notes": "смена ридера на промпте v1",
+  "data": "metrics.csv содержит вопрос, контексты, ответ, эталон и три метрики"
+}

@@ -1,0 +1,31 @@
+# Зависимости ноутбуков 01 и 02. Прогоны шли на Kaggle с двумя T4 в августе 2026,
+# точные версии окружения не зафиксированы - пины стоят только там, где они важны.
+
+# Эмбеддер, реранкер, векторный поиск
+sentence-transformers
+faiss-cpu
+
+# Ридер: квантованные Llama-3-8B и Qwen2.5-7B
+torch
+transformers
+accelerate
+bitsandbytes
+
+# Судья и метрики
+ragas<1.0            # в 1.0 переезжают импорты: ragas.metrics -> ragas.metrics.collections
+langchain
+langchain-core
+langchain-community<0.4.2
+langchain_openai
+datasets
+
+# Данные и визуализация
+gdown
+pandas
+nltk
+scikit-learn         # TfidfVectorizer для чистки подписей BLIP
+pacmap
+umap-learn
+seaborn
+plotly
+openpyxl
